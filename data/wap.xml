@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config>
+    <Controller>
+        <Geometry left="0" top="0"/>
+        <Debug>False</Debug>
+        <TopMost>False</TopMost>
+        <Network>
+            <!-- Адрес трейнсима -->
+            <TrainSim ip="127.0.0.1" bind_port="2000" send_port="1999"/>
+        </Network>
+    </Controller>
+</Config>

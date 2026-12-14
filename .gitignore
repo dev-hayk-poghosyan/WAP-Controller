@@ -1,0 +1,8 @@
+CMakeLists.txt.user*
+Thumbs.db
+.build-dir
+.release-dir
+data/*.user
+.vs
+out
+CMakeSettings.json
